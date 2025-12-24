@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .main {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #345d79, #000000);
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        background-color: rgba(255, 255, 255, 0.1);
+        padding: 30px;
+
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+      }
+      input {
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        width: 250px;
+      }
+      button {
+        text-align: center;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        background-color: #345d79;
+        color: white;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+      button:hover {
+        background-color: #274a5e;
+      }
+      span {
+        display: none;
+        color: rgb(56, 7, 7);
+        font-size: 18px;
+      }
+      h5{
+        color: white;
+        text-align: center;
+        font-size: 15px;
+        font-weight: bold;
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <form autocorrect="off">
+        <input type="text" placeholder="Username" class="username" />
+        <span class="userErr">Enter valid Username</span>
+        <input type="text" placeholder="Email" class="email" />
+        <span class="emailErr">Enter valid Email</span>
+        <input type="password" placeholder="Password" class="password" />
+        <span class="passErr">Enter valid Password</span>
+        <button>Submit</button>
+        <h5>Everything is working correctly.</h5>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
